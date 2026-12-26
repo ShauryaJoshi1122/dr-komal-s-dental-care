@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Dr Komal's Dental Care</title>
+  <meta name="description" content="Contact Dr Komal's Dental Care. Book an appointment, view location, and get in touch. Gentle care for a confident smile.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact & Booking | Dr Komal's Dental Care">
+  <meta property="og:description" content="Gentle care for a confident smile. Book an appointment or get in touch.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dkomaldentalcare.com/contact.html">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1509395176864-7496b3b4e3e3?w=1200&h=630&fit=crop">
+
+  <!-- Tailwind CDN with design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#2D3748',
+          secondary: '#EDF2F7',
+          accent: '#FF6B6B',
+          surface: '#F8FAFC',
+          ink: '#0F172A',
+        },
+        fontFamily: {
+          heading: ['Outfit', 'sans-serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif'],
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ========================== STICKY HEADER ========================== -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Icon -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary">
+          <path d="M20 6L14 12H20L20 6ZM14 12L10 18H22L14 12ZM10 18L6 24H26L10 18Z"/>
+        </svg>
+        <span class="text-xl font-bold text-primary">Dr Komal's Dental Care</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-primary font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:072030 67707" class="inline-flex items-center gap-2 px-4 py-2 border border-primary text-primary rounded-full text-sm font-medium hover:bg-primary hover:text-white transition-all">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.34L8 12.18a2 2 0 0 1-1.73.38 2 2 0 0 1-2.05-2.11l3.29-3.29a7.96 7.96 0 0 0-.95-2.98 7.95 7.95 0 0 0-2.81-.95 7.96 7.96 0 0 0-2.98-.95 7.96 7.96 0 0 0-2.98-1.99h3a2 2 0 0 1 2 1.72 7.73 7.73 0 0 0 2.81 1.02 7.73 7.73 0 0 0 1.02 2.81 7.73 7.73 0 0 0 .38 2.05l-3.29 3.29a2 2 0 0 1-.38 2.05 2 2 0 0 1-2.05 2.11l3.3 3.3a19.74 19.74 0 0 1-6 6 19.5 19.5 0 0 1-3.07 3.07 19.79 19.79 0 0 1-8.63 8.63h3a2 2 0 0 1 2 1.72 2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 2.81 1.02 12.84 12.84 0 0 0 1.02 2.81 12.84 12.84 0 0 0 .38 2.34l-3.42 3.42a2 2 0 0 1-2.05 2.11l3.3 3.3a19.74 19.74 0 0 1-6 6 19.5 19.5 0 0 1-3.07 3.07 19.79 19.79 0 0 1-8.63 8.63h3a2 2 0 0 1 2 1.72z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 border border-accent text-accent rounded-full text-sm font-medium hover:bg-accent hover:text-white transition-all">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 3h14c1.1 0 2 .9 2 2v14a2 2 0 0 1-2 2h-3m-3 0L3 12V5a2 2 0 0 1 2-2z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================== MOBILE DRAWER ========================== -->
+  <div class="mobile-drawer fixed inset-0 z-40 bg-white hidden opacity-90">
+    <div class="flex flex-col h-full p-6 pt-16 gap-4">
+      <a href="index.html" class="text-primary font-bold text-lg mb-4">Home</a>
+      <a href="about.html" class="text-slate-700 mb-3">About</a>
+      <a href="services.html" class="text-slate-700 mb-3">Services</a>
+      <a href="reviews.html" class="text-slate-700 mb-3">Reviews</a>
+      <a href="contact.html" class="text-primary font-medium">Contact</a>
+      <div class="mt-8 pt-8 border-t border-slate-100">
+        <a href="tel:072030 67707" class="text-primary font-medium">Call: 072030 67707</a>
+        <a href="https://wa.me/917203067707" class="text-accent font-medium mt-2">WhatsApp: 917203067707</a>
+        <p class="text-slate-500 text-sm mt-3">Ff 101, Ratnam Heights, 30 Meter Khodiyar Nagar Rd, Ravaliya Mahudevegon, Harni, Vadodara, Gujarat 390022</p>
+      </div>
+    </div>
+    <button class="absolute top-6 right-6 md:hidden w-10 h-10 flex items-center justify-center text-slate-600 rounded-full hover:bg-slate-100 hover:text-primary transition-colors" id="mobileMenuBtn" aria-label="Open menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+
+  <!-- ========================== HERO SECTION ========================== -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Get in Touch</p>
+          <h1 class="text-4xl md:text-5xl font-bold text-primary leading-tight mb-6">
+            Contact &amp; Booking
+          </h1>
+          <p class="text-slate-600 text-lg mb-8 max-w-xl">
+            Have questions or ready to schedule? We're here to help you achieve a healthier, brighter smile.
+          </p>
+          <div class="space-y-3">
+            <a href="tel:072030 67707" class="inline-flex items-center gap-2 px-5 py-3 border border-primary text-primary rounded-full text-sm font-medium hover:bg-primary hover:text-white transition-all">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.34L8 12.18a2 2 0 0 1-1.73.38 2 2 0 0 1-2.05-2.11l3.29-3.29a7.96 7.96 0 0 0-.95-2.98 7.95 7.95 0 0 0-2.81-.95 7.96 7.96 0 0 0-2.98-.95 7.96 7.96 0 0 0-2.98-1.99h3a2 2 0 0 1 2 1.72 7.73 7.73 0 0 0 2.81 1.02 7.73 7.73 0 0 0 1.02 2.81 7.73 7.73 0 0 0 .38 2.05l-3.29 3.29a2 2 0 0 1-.38 2.05 2 2 0 0 1-2.05 2.11l3.3 3.3a19.74 19.74 0 0 1-6 6 19.5 19.5 0 0 1-3.07 3.07 19.79 19.79 0 0 1-8.63 8.63h3a2 2 0 0 1 2 1.72 2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 2.81 1.02 12.84 12.84 0 0 0 1.02 2.81 12.84 12.84 0 0 0 .38 2.34l-3.42 3.42a2 2 0 0 1-2.05 2.11l3.3 3.3a19.74 19.74 0 0 1-6 6 19.5 19.5 0 0 1-3.07 3.07 19.79 19.79 0 0 1-8.63 8.63h3a2 2 0 0 1 2 1.72z"/>
+              </svg>
+              Call: 072030 67707
+            </a>
+            <a href="https://wa.me/917203067707" class="inline-flex items-center gap-2 px-5 py-3 border border-accent text-accent rounded-full text-sm font-medium hover:bg-accent hover:text-white transition-all">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2.01 5.99a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0 2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0 2 2 0 0 1-2.83 0zm2.54 16.26a4.96 4.96 0 0 0 0 7.07 4.96 4.96 0 0 0 7.07 0 4.96 4.96 0 0 0-7.07 0 4.96 4.96 0 0 0-7.07 0zm7.76-11.14a2.12 2.12 0 0 1-3.01 0 2.12 2.12 0 0 1 0-3.01 2.12 2.12 0 0 1 3.01 0zm-5.4 7.46h2.85l2.17 2.16a1 1 0 0 1-1.42 1.42L1.6 9.06zM12 2.01l2.16 2.17a1 1 0 0 1 1.42 1.42l-2.16 2.17a1 1 0 0 1-1.42-1.42L12 5.02z"/>
+              </svg>
+              WhatsApp: 917203067707
+            </a>
+          </div>
+        </div>
+
+        <!-- Map Preview -->
+        <div class="relative">
+          <iframe
+            class="w-full h-64 md:h-96 rounded-2xl overflow-hidden"
+            src="https://maps.google.com/maps?q=Dr%20Komal%27s%20Dental%20Care%20Ff%20101%2C%20Ratnam%20Heights%2C%2030%20Meter%20Khodiyar%20Nagar%20Rd%2C%20Ravaliya%20Mahudevegon%2C%20Harni%2C%20Vadodara%2C%20Gujarat%20390022&output=embed"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <div class="absolute inset-0 bg-primary/5 rounded-2xl opacity-30"></div>
+          <a href="https://www.google.com/maps/place/Dr+Komal%27s+Dental+Care/data!3m6!1s0x395fcf9faa291e57:0xb4279423ebefc269!8m2!3d22.324898!4d73.232633!5e0!3m2!1sen!12m2!1m5!1m1!1s0x395fcf9faa291e57:0xb4279423ebefc269!2m3!1d3696.37!2d73.232633!3d22.324898" target="_blank" class="absolute bottom-3 right-3 px-4 py-2 bg-white text-accent rounded-xl text-sm font-medium shadow-lg shadow-slate-900/5 hover:opacity-90 transition-opacity">
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== QUICK ACTION CARDS ========================== -->
+  <section class="py-24 md:py-32 bg-secondary">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Quick Actions</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-primary">Contact & Book</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Call Card -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg shadow-slate-900/5 text-center hover:shadow-xl transition-shadow">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mx-auto mb-3 text-primary">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.34L8 12.18a2 2 0 0 1-1.73.38 2 2 0 0 1-2.05-2.11l3.29-3.29a7.96 7.96 0 0 0-.95-2.98 7.95 7.95 0 0 0-2.81-.95 7.96 7.96 0 0 0-2.98-.95 7.96 7.96 0 0 0-2.98-1.99h3a2 2 0 0 1 2 1.72 7.73 7.73 0 0 0 2.81 1.02 7.73 7.73 0 0 0 1.02 2.81 7.73 7.73 0 0 0 .38 2.05l-3.29 3.29a2 2 0 0 1-.38 2.05 2 2 0 0 1-2.05 2.11l3.3 3.3a19.74 19.74 0 0 1-6 6 19.5 19.5 0 0 1-3.07 3.07 19.79 19.79 0 0 1-8.63 8.63h3a2 2 0 0 1 2 1.72 2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 2.81 1.02 12.84 12.84 0 0 0 1.02 2.81 12.84 12.84 0 0 0 .38 2.34l-3.42 3.42a2 2 0 0 1-2.05 2.11l3.3 3.3a19.74 19.74 0 0 1-6 6 19.5 19.5 0 0 1-3.07 3.07 19.79 19.79 0 0 1-8.63 8.63h3a2 2 0 0 1 2 1.72z"/>
+          </svg>
+          <h3 class="text-xl font-bold text-primary mb-1">Call Now</h3>
+          <p class="text-slate-500 text-sm">072030 67707</p>
+        </div>
+
+        <!-- WhatsApp Card -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg shadow-slate-900/5 text-center hover:shadow-xl transition-shadow">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mx-auto mb-3 text-accent">
+            <path d="M2.01 5.99a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0 2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0zm2.54 16.26a4.96 4.96 0 0 0 0 7.07 4.96 4.96 0 0 0 7.07 0 4.96 4.96 0 0 0-7.07 0 4.96 4.96 0 0 0-7.07 0zm7.76-11.14a2.12 2.12 0 0 1-3.01 0 2.12 2.12 0 0 1 0-3.01 2.12 2.12 0 0 1 3.01 0zm-5.4 7.46h2.85l2.17 2.16a1 1 0 0 1-1.42 1.42L1.6 9.06zM12 2.01l2.16 2.17a1 1 0 0 1 1.42 1.42l-2.16 2.17a1 1 0 0 1-1.42-1.42L12 5.02z"/>
+          </svg>
+          <h3 class="text-xl font-bold text-accent mb-1">WhatsApp</h3>
+          <p class="text-slate-500 text-sm">917203067707</p>
+        </div>
+
+        <!-- Hours Card -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg shadow-slate-900/5 text-center hover:shadow-xl transition-shadow">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mx-auto mb-3 text-primary">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          <h3 class="text-xl font-bold text-primary mb-1">Hours</h3>
+          <p class="text-slate-500 text-sm">Mon - Sat: By Appointment</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== BOOKING FORM ========================== -->
+  <section class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Book Your Visit</p>
+          <h2 class="text-3xl md:text-4xl font-bold text-primary leading-tight mb-6">Schedule an Appointment</h2>
+          <p class="text-slate-600 text-lg mb-8 max-w-xl">
+            Fill out the form below and we'll get back to you within 24 hours to confirm your booking.
+          </p>
+
+          <!-- Booking Form -->
+          <form id="bookingForm" class="space-y-5">
+            <div>
+              <label for="fullName" class="block text-sm font-medium text-slate-700 mb-2">Full Name</label>
+              <input type="text" id="fullName" name="fullName" required
+                class="w-full px-4 py-3 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors"
+                placeholder="Enter your full name">
+            </div>
+
+            <div>
+              <label for="phone" class="block text-sm font-medium text-slate-700 mb-2">Phone Number</label>
+              <input type="tel" id="phone" name="phone"
+                class="w-full px-4 py-3 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors"
+                placeholder="Enter your phone number">
+            </div>
+
+            <div>
+              <label for="service" class="block text-sm font-medium text-slate-700 mb-2">Select Service</label>
+              <select id="service" name="service"
+                class="w-full px-4 py-3 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors appearance-none bg-white cursor-pointer">
+                <option value="" disabled>Choose a service</option>
+                <option value="General Dentistry">General Dentistry</option>
+                <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+                <option value="Orthodontics">Orthodontics</option>
+                <option value="Dental Implants">Dental Implants</option>
+                <option value="Pediatric Dentistry">Pediatric Dentistry</option>
+                <option value="Emergency Dental">Emergency Dental</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="datetime" class="block text-sm font-medium text-slate-700 mb-2">Preferred Date & Time</label>
+              <input type="datetime-local" id="datetime" name="datetime"
+                class="w-full px-4 py-3 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors">
+            </div>
+
+            <div>
+              <label for="message" class="block text-sm font-medium text-slate-700 mb-2">Message (Optional)</label>
+              <textarea id="message" name="message"
+                class="w-full px-4 py-3 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary h-24 resize-none font-medium text-slate-600"
+                placeholder="Anything else we should know?"></textarea>
+            </div>
+
+            <button type="submit"
+              class="w-full px-6 py-4 bg-primary text-white rounded-xl text-lg font-medium hover:bg-slate-900/80 transition-colors">
+              Submit Booking
+            </button>
+          </form>
+        </div>
+
+        <div class="space-y-6">
+          <!-- Service Highlights -->
+          <div>
+            <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Our Services</p>
+            <h3 class="text-xl font-bold text-primary mb-3">We Offer Comprehensive Care</h3>
+            <ul class="space-y-3 text-slate-600 text-sm">
+              <li class="flex items-start gap-3">
+                <svg width="4" height="4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="mt-1">
+                  <circle cx="1" cy="1" r="1"></circle>
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                </svg>
+                <span>General Dentistry</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg width="4" height="4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="mt-1">
+                  <circle cx="1" cy="1" r="1"></circle>
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                </svg>
+                <span>Cosmetic Dentistry</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg width="4" height="4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="mt-1">
+                  <circle cx="1" cy="1" r="1"></circle>
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                </svg>
+                <span>Orthodontics</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Business Hours -->
+          <div>
+            <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Business Hours</p>
+            <p class="text-slate-600 text-sm">Mon - Sat: By Appointment / Call for Hours</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== FOOTER ========================== -->
+  <footer class="bg-primary/5 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid md:grid-cols-2 gap-12">
+        <!-- Brand & Summary -->
+        <div>
+          <div class="flex items-center gap-2 mb-6">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary">
+              <path d="M20 6L14 12H20L20 6ZM14 12L10 18H22L14 12ZM10 18L6 24H26L10 18Z"/>
+            </svg>
+            <span class="text-xl font-bold text-primary">Dr Komal's Dental Care</span>
+          </div>
+          <p class="text-slate-400 text-sm mb-6">
+            Gentle care for a confident smile. We provide comprehensive dental services with a personal touch.
+          </p>
+          <p class="text-slate-400 text-sm">
+            <span class="font-medium">Rating:</span> 4.9 (167 reviews)
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-sm font-medium text-slate-300 uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-3 text-slate-400 text-sm">
+            <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="text-sm font-medium text-slate-300 uppercase tracking-wider mb-4">Contact</h4>
+          <ul class="space-y-3 text-slate-400 text-sm">
+            <li class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mt-1 text-primary">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.34L8 12.18a2 2 0 0 1-1.73.38 2 2 0 0 1-2.05-2.11l3.29-3.29a7.96 7.96 0 0 0-.95-2.98 7.95 7.95 0 0 0-2.81-.95 7.96 7.96 0 0 0-2.98-.95 7.96 7.96 0 0 0-2.98-1.99h3a2 2 0 0 1 2 1.72 7.73 7.73 0 0 0 2.81 1.02 7.73 7.73 0 0 0 1.02 2.81 7.73 7.73 0 0 0 .38 2.05l-3.29 3.29a2 2 0 0 1-.38 2.05 2 2 0 0 1-2.05 2.11l3.3 3.3a19.74 19.74 0 0 1-6 6 19.5 19.5 0 0 1-3.07 3.07 19.79 19.79 0 0 1-8.63 8.63h3a2 2 0 0 1 2 1.72z"/>
+              </svg>
+              <span>Ff 101, Ratnam Heights, 30 Meter Khodiyar Nagar Rd, Ravaliya Mahudevegon, Harni, Vadodara, Gujarat 390022</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mt-1 text-primary">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.34L8 12.18a2 2 0 0 1-1.73.38 2 2 0 0 1-2.05-2.11l3.29-3.29a7.96 7.96 0 0 0-.95-2.98 7.95 7.95 0 0 0-2.81-.95 7.96 7.96 0 0 0-2.98-.95 7.96 7.96 0 0 0-2.98-1.99h3a2 2 0 0 1 2 1.72 7.73 7.73 0 0 0 2.81 1.02 7.73 7.73 0 0 0 1.02 2.81 7.73 7.73 0 0 0 .38 2.05l-3.29 3.29a2 2 0 0 1-.38 2.05 2 2 0 0 1-2.05 2.11l3.3 3.3a19.74 19.74 0 0 1-6 6 19.5 19.5 0 0 1-3.07 3.07 19.79 19.79 0 0 1-8.63 8.63h3a2 2 0 0 1 2 1.72z"/>
+              </svg>
+              <span>Phone: 072030 67707</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mt-1 text-accent">
+                <path d="M2.01 5.99a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0 2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0zm2.54 16.26a4.96 4.96 0 0 0 0 7.07 4.96 4.96 0 0 0 7.07 0 4.96 4.96 0 0 0-7.07 0 4.96 4.96 0 0 0-7.07 0zm7.76-11.14a2.12 2.12 0 0 1-3.01 0 2.12 2.12 0 0 1 0-3.01 2.12 2.12 0 0 1 3.01 0zm-5.4 7.46h2.85l2.17 2.16a1 1 0 0 1-1.42 1.42L1.6 9.06zM12 2.01l2.16 2.17a1 1 0 0 1 1.42 1.42l-2.16 2.17a1 1 0 0 1-1.42-1.42L12 5.02z"/>
+              </svg>
+              <span>WhatsApp: 917203067707</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="mt-12 pt-12 border-t border-slate-200 text-center text-slate-500 text-sm">
+        <p>&copy; 2024 Dr Komal's Dental Care. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================== BOTTOM SCRIPTS ========================== -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.querySelector('.mobile-drawer');
+
+    if (mobileMenuBtn && mobileDrawer) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('hidden');
+      });
+    }
+
+    // Close mobile drawer when a link is clicked
+    const mobileLinks = mobileDrawer ? mobileDrawer.querySelectorAll('a') : [];
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        if (mobileDrawer) mobileDrawer.classList.add('hidden');
+      });
+    });
+  </script>
+
+  <script>
+    // Intersection Observer for scroll reveal
+    const revealElements = document.querySelectorAll('.reveal-on-scroll');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    });
+
+    // Initialize elements with default visibility
+    revealElements.forEach(el => {
+      el.style.opacity = '1';
+      el.style.transform = 'translateY(0)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      revealObserver.observe(el);
+    });
+  </script>
+
+  <script>
+    // Booking Form Submission
+    const bookingForm = document.getElementById('bookingForm');
+
+    if (bookingForm) {
+      bookingForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const fullName = document.getElementById('fullName').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const service = document.getElementById('service').value;
+        const datetime = document.getElementById('datetime').value;
+        const message = document.getElementById('message').value.trim();
+
+        // Basic validation
+        if (!fullName || !phone || !service || !datetime) {
+          alert('Please fill in all required fields.');
+          return;
+        }
+
+        // Show confirmation
+        const confirmationHTML = `
+          <div class="fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4">
+            <div class="bg-white rounded-2xl p-8 max-w-sm w-full text-center shadow-lg shadow-slate-900/5">
+              <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mx-auto mb-6 text-primary">
+                <path d="M20 6L9 17l-5-5"/>
+              </svg>
+              <h3 class="text-xl font-bold text-primary mb-3">Booking Submitted</h3>
+              <p class="text-slate-600 mb-6">Thank you <strong>${fullName}</strong>! Your appointment request has been received.</p>
+              <p class="text-slate-600 text-sm mb-4">Service: <strong>${service}</strong></p>
+              <p class="text-slate-600 text-sm mb-4">Preferred Time: <strong>${datetime}</strong></p>
+              ${phone ? `<p class="text-slate-600 text-sm mb-4">Phone: <strong>${phone}</strong></p>` : ''}
+              <p class="text-slate-600 text-sm">${message ? `Message: "${message}"<br>` : ''}We'll contact you within 24 hours to confirm.</p>
+              <button class="px-6 py-3 bg-primary text-white rounded-full text-sm font-medium">Close</button>
+            </div>
+          </div>
+        `;
+
+        document.body.insertAdjacentHTML('beforeend', confirmationHTML);
+
+        // Add close button functionality
+        const closeBtn = confirmationHTML.querySelector('button');
+        if (closeBtn) {
+          closeBtn.addEventListener('click', () => {
+            const modal = closeBtn.closest('.fixed');
+            if (modal) modal.remove();
+          });
+        }
+
+        // Auto-remove after 8 seconds
+        setTimeout(() => {
+          const modal = document.querySelector('.fixed.inset-0');
+          if (modal) modal.remove();
+        }, 8000);
+
+        // Pre-filled WhatsApp link if phone exists
+        if (phone) {
+          const whatsappUrl = `https://wa.me/917203067707?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment.%20Name%3A%20${encodeURIComponent(fullName)}%0ADate%20%26%20Time%3A%20${encodeURIComponent(datetime)}%0AService%3A%20${encodeURIComponent(service)}%0AMessage%3A%20${encodeURIComponent(message)}`;
+          window.open(whatsappUrl, '_blank');
+        }
+      });
+    }
+  </script>
+</body>
+</html>

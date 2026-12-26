@@ -1,0 +1,48 @@
+{
+  "niche": "dental-clinic",
+  "tone": "trustworthy, modern, caring",
+  "tagline": "Gentle care for a confident smile",
+  "primary_hex": "#2D3748",
+  "secondary_hex": "#EDF2F7",
+  "accent_hex": "#FF6B6B",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "DK",
+  "services": [
+    {
+      "name": "General Dentistry",
+      "short": "Comprehensive oral health check-ups and preventive care",
+      "benefit": "Maintain long-term dental health and avoid complex treatments"
+    },
+    {
+      "name": "Cosmetic Dentistry",
+      "short": "Teeth whitening, veneers, and smile makeovers",
+      "benefit": "Achieve a brighter, more confident smile quickly"
+    },
+    {
+      "name": "Orthodontics",
+      "short": "Clear aligners and braces for teeth straightening",
+      "benefit": "Straighten teeth discreetly and improve bite alignment"
+    },
+    {
+      "name": "Dental Implants",
+      "short": "Permanent tooth replacement using titanium posts",
+      "benefit": "Restore full chewing function and natural-looking aesthetics"
+    },
+    {
+      "name": "Pediatric Dentistry",
+      "short": "Gentle dental care tailored for children and teens",
+      "benefit": "Establish positive oral habits and healthy smiles from a young age"
+    },
+    {
+      "name": "Emergency Dental",
+      "short": "Prompt treatment for toothaches, trauma, and urgent issues",
+      "benefit": "Quick relief and stabilization of dental emergencies"
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
